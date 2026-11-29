@@ -1,0 +1,5 @@
+[Unit]
+Description=Refresh Space Tether usage
+[Service]
+Type=oneshot
+ExecStart=tether usage-sync

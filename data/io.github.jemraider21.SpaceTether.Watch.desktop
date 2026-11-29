@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Space Tether Watch
+Exec=space-tether-watch
+Icon=utilities-terminal
+Categories=Development;
+X-CosmicApplet=true
+NoDisplay=true

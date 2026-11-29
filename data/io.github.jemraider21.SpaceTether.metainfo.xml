@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.jemraider21.SpaceTether</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>Space Tether</name>
+  <summary>Configure coding agents and track their activity on COSMIC Desktop</summary>
+  <description><p>Choose a default coding agent, configure model providers, stream chat responses and review usage and crash history from the COSMIC desktop.</p></description>
+  <developer id="io.github.jemraider21"><name>Space Tether contributors</name></developer>
+  <launchable type="desktop-id">io.github.jemraider21.SpaceTether.desktop</launchable>
+  <url type="homepage">https://github.com/jemraider21/space-tether-chatgpt</url>
+  <provides><id>com.system76.CosmicApplication</id></provides>
+</component>

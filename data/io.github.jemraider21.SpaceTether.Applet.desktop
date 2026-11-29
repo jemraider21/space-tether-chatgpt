@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Space Tether Agents
+Exec=space-tether-applet
+Icon=utilities-terminal
+Categories=Development;
+X-CosmicApplet=true
+NoDisplay=true

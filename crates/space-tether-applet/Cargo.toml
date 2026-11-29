@@ -1,0 +1,12 @@
+[package]
+name = "space-tether-applet"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+space-tether-common.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+libcosmic.workspace = true
+notify = "8"

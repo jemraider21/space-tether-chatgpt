@@ -1,0 +1,8 @@
+[Unit]
+Description=Refresh Space Tether usage every 15 minutes
+[Timer]
+OnCalendar=*:0/15
+Persistent=true
+Unit=space-tether-usage.service
+[Install]
+WantedBy=timers.target

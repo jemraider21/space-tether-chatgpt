@@ -1,0 +1,7 @@
+[Unit]
+Description=Watch COSMIC accent colors
+[Path]
+PathChanged=%E/cosmic/com.system76.CosmicTheme.Dark/v1/accent
+PathChanged=%E/cosmic/com.system76.CosmicTheme.Light/v1/accent
+[Install]
+WantedBy=default.target

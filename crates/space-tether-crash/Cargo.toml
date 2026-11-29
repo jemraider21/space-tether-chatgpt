@@ -1,0 +1,13 @@
+[package]
+name = "space-tether-crash"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+space-tether-common.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

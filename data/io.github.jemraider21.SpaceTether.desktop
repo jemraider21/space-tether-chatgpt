@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Space Tether
+Exec=space-tether-app
+Icon=utilities-terminal
+Categories=Development;

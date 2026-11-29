@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.jemraider21.SpaceTether.Applet</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>Space Tether Agents</name>
+  <summary>Launch agents and view provider quotas from the COSMIC panel</summary>
+  <description><p>Switch the active coding agent and review session and weekly quota observations in a COSMIC panel popup. Middle-click the panel icon to launch a session.</p></description>
+  <developer id="io.github.jemraider21"><name>Space Tether contributors</name></developer>
+  <launchable type="desktop-id">io.github.jemraider21.SpaceTether.Applet.desktop</launchable>
+  <url type="homepage">https://github.com/jemraider21/space-tether-chatgpt</url>
+  <provides><id>com.system76.CosmicApplet</id></provides>
+</component>

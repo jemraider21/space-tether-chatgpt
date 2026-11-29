@@ -1,0 +1,9 @@
+[Unit]
+Description=Space Tether crash notifications
+PartOf=graphical-session.target
+[Service]
+ExecStart=space-tether-crash
+Restart=on-failure
+RestartSec=10
+[Install]
+WantedBy=graphical-session.target

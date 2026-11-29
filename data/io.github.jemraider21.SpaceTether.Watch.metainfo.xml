@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.jemraider21.SpaceTether.Watch</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <name>Space Tether Watch</name>
+  <summary>Monitor coding sessions waiting for input</summary>
+  <description><p>See which agent sessions are blocked on an approval or waiting for input and return to the corresponding terminal or tmux pane.</p></description>
+  <developer id="io.github.jemraider21"><name>Space Tether contributors</name></developer>
+  <launchable type="desktop-id">io.github.jemraider21.SpaceTether.Watch.desktop</launchable>
+  <url type="homepage">https://github.com/jemraider21/space-tether-chatgpt</url>
+  <provides><id>com.system76.CosmicApplet</id></provides>
+</component>

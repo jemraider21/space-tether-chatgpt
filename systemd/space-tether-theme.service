@@ -1,0 +1,5 @@
+[Unit]
+Description=Refresh the Space Tether terminal theme
+[Service]
+Type=oneshot
+ExecStart=tether theme-sync
