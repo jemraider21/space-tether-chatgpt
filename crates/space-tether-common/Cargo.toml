@@ -1,0 +1,10 @@
+[package]
+name = "space-tether-common"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+ron = "0.12"
+serde = "1"
+tempfile = "3"

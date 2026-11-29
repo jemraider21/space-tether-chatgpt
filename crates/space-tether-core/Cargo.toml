@@ -1,0 +1,16 @@
+[package]
+name = "space-tether-core"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "tether"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap = { version = "4", features = ["derive"] }
+space-tether-common = { path = "../space-tether-common" }
+
+[dev-dependencies]
+tempfile = "3"
